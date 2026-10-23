@@ -1,0 +1,1 @@
+This section will cover actual addon development, focused primarily on the C ABI, and also briefly cover how C ABI bindings for other languages should be constructed.
