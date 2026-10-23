@@ -7,6 +7,7 @@ All addons need to link to `addon_api.h` or an equivalent implementation.
 
 # Addon Development
 A bare-bones, basic addon that just prints when its loaded and unloaded could look like this.
+
 ```c
 #define ADDON_API_IMPLEMENTATION
 #include "addon_api.h"
@@ -30,6 +31,8 @@ bp_addon_info bp_addon(const bp_api* api) {
 	};
 }
 ```
+
+The `addon_api.h` file serves as the primary source of documentation of what each part does, and what functions or events exist for an addon to use.
 
 # Addon Bindings
 
@@ -66,6 +69,7 @@ pub struct bp_vec3 {
 pub struct bp_api_player {
     pub sendMessage: Option<unsafe extern "C" fn(player: *mut bp_player, message: *const c_char)>,
 }
+
 #[repr(C)]
 pub struct bp_player_chat_event {
     pub player: *mut bp_player,
